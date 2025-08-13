@@ -2,8 +2,8 @@ Welcome to the COMP4034_AUT_2526 wiki! We will be using this space as a "lab boo
 
 ## Suggested working order
 We suggest you work through the wiki in the following order:
-1. Git basics
-2. ROS2 basics 
+1. ROS2 basics
+2. Git basics 
 3. Minitask 1 - publish, subscribe, and go!
 4. Minitask 2 - robot behaviours
 5. Minitask 3 - robot vision
