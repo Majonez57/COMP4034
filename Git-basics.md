@@ -30,5 +30,9 @@ Congratulations! You have successfully cloned the code from our GitHub onto your
 
 # Useful links
 [Download git and access git tutorials](https://git-scm.com/) 
+
+[Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
 [Ubuntu terminal tutorial](https://help.ubuntu.com/community/UsingTheTerminal)
+
 [Linux command line cheat sheet](https://phoenixnap.com/kb/wp-content/uploads/2023/11/linux-commands-cheat-sheet-pdf.pdf)
