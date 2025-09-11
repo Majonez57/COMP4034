@@ -36,7 +36,12 @@ Gazebo (the TurtleBot simulation software) might take a few minutes to launch th
 We will leave this open for the rest of this tutorial. It's important to make sure you don't close the terminal running Gazebo, else the simulation will close and you'll need to restart it. 
 
 ## Exploring Nodes, Topics and Messages
+ROS2 predominantly uses a publisher/subscriber architecture for communication. We will go into more detail in the lectures, but for now it's easy to understand "nodes" as "tasks the robot will achieve", "topics" as channels of communication between tasks, and "messages" as the type of information sent on the channels. A simple example of how these concepts works is below, using a node that runs the robot's LIDAR and a node that runs the robot's movement: 
+
+
+
 ## Teleoperating the TurtleBot 
+`ros2 run turtlebot3_teleop teleop_keyboard`
 
 # Using the real robots
 
