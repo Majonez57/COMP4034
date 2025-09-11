@@ -10,8 +10,31 @@ This first section is designed to be completed in B85. In this section, we will 
 4. How to teleoperate (drive around) the TurtleBot in simulation 
 
 ## Initial setup
-* adding ws sources to bash
+ROS2 is already installed on the lab machines, however you will find it helpful to edit your `.bashrc` file on these machines to make using ROS2 easier:
+1. Open a terminal, and type `nano ~/.bashrc`
+2. Use your arrow keys to move to the end of the file
+3. Add the following lines to the end of the file:
+  *`source /opt/ros/humble/setup.bash`
+  *`source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
+  *`export ROS_DOMAIN_ID=30 #TURTLEBOT3`
+  *`export TURTLEBOT3_MODEL=waffle`
+  *`source /usr/share/gazebo/setup.bash`
+4. Press `ctrl + x` on your keyboard, then Y, then Enter
+5. In your terminal, type `source ~/.bashrc`
+
+This will make sure everything you need for ROS2 will be initialised whenever you open a new terminal. 
+
 ## Running the TurtleBot simulation 
+You can now run the TurtleBot simulation to check your install. 
+1. In your terminal, navigate to your workspace using `cd turtlebot_ws`
+2. Run the following command: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
+
+Gazebo (the TurtleBot simulation software) might take a few minutes to launch the first time. Once it's launched, it should open the world below:
+
+![Gazebo TurtleBot3 World](https://emanual.robotis.com/assets/images/platform/turtlebot3/simulation/gazebo_world.png)
+
+We will leave this open for the rest of this tutorial. It's important to make sure you don't close the terminal running Gazebo, else the simulation will close and you'll need to restart it. 
+
 ## Exploring Nodes, Topics and Messages
 ## Teleoperating the TurtleBot 
 
@@ -29,3 +52,7 @@ This first section is designed to be completed in B85. In this section, we will 
 [Linux commands cheat sheet](https://phoenixnap.com/kb/wp-content/uploads/2023/11/linux-commands-cheat-sheet-pdf.pdf)
 
 [ROS2 Humble tutorials](https://docs.ros.org/en/humble/Tutorials.html)
+
+[TurtleBot3 quick-start guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/)
+
+[TurtleBot3 simulation install guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#gazebo-simulation)
