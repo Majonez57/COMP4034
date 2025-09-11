@@ -11,7 +11,7 @@ This first section is designed to be completed in B85. In this section, we will 
 
 ## Initial setup
 ROS2 is already installed on the lab machines, however you will find it helpful to edit your `.bashrc` file on these machines to make using ROS2 easier:
-1. Open a terminal, and type `nano ~/.bashrc`
+1. [ ] Open a terminal, and type `nano ~/.bashrc`
 2. Use your arrow keys to move to the end of the file
 3. Add the following lines to the end of the file:
   *`source /opt/ros/humble/setup.bash`
