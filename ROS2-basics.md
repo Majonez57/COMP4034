@@ -14,11 +14,11 @@ ROS2 is already installed on the lab machines, however you will find it helpful 
 1. Open a terminal, and type `nano ~/.bashrc`
 2. Use your arrow keys to move to the end of the file
 3. Add the following lines to the end of the file:
-  *`source /opt/ros/humble/setup.bash`
-  *`source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
-  *`export ROS_DOMAIN_ID=30 #TURTLEBOT3`
-  *`export TURTLEBOT3_MODEL=waffle`
-  *`source /usr/share/gazebo/setup.bash`
+  * `source /opt/ros/humble/setup.bash`
+  * `source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
+  * `export ROS_DOMAIN_ID=30 #TURTLEBOT3`
+  * `export TURTLEBOT3_MODEL=waffle`
+  * `source /usr/share/gazebo/setup.bash`
 4. Press `ctrl + x` on your keyboard, then Y, then Enter
 5. In your terminal, type `source ~/.bashrc`
 
