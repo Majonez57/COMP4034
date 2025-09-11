@@ -25,8 +25,51 @@ The first step when working with git is often to use `git clone`. This creates a
 Congratulations! You have successfully cloned the code from our GitHub onto your local machine. This is a good opportunity to practice your command line skills ;) try exploring your newly-downloaded repository using `cd` to change directories and `ls` to list directory contents. 
 
 # Making a new repository in GitLab
-**STOP!** Before you complete this section you will need access to GitLab! You should sign-in to GitLab to activate your account. If you receive any kind of error message, email Liz with your student ID and your IT login name. 
+**STOP!** Before you complete this section you will need access to [GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to GitLab to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u). We will be assigning GitLab projects to teams later in the term, but to complete this section choose one person's account. 
 
+1. The first thing you need to do is create a new project. From the left side panel choose "Projects", and then click the "New project" button in the top right corner of the screen. 
+2. Select "Create blank project"
+3. Name the project something sensible (like "COMP4034 git basics")
+4. In the "group or namespace" drop-down, select your username 
+5. Leave the rest of the settings as they are, and click "create project"
+
+Move into that project. A readme will have been created with some instructions in, under the heading "Add your files". Let's explore what each of these commands do before we run them.
+
+`cd existing_repo`: `cd` means "change directory", and you will need to replace "existing_repo" with the name of the repository you cloned previously.
+
+`git remote add origin [url]`: this runs the git command "add origin". The origin, or the source code, is what is on your machine. The "remote" part lets git know we're adding a new remote location (i.e. GitLab, a location on the Internet).
+
+`git branch -M main`: git has a branching structure, which you can learn more about from the resources below - but for now, you just need to understand that this command sets git to the main version of the code.
+
+`git push -uf origin main`: "git push" is the command used to move code from your local repository to your remote repository, and this command puts the code in the "main" branch. You can find out more about the "-uf" flag in the resources at the end of this page. 
+
+Before we can work with our GitLab repository, we need to enable the "Allow force push" setting. In the project, go to "Settings > Branch Rules" and click "View details" next to the main branch. Toggle the switch to allow force push. 
+
+We also need to set up an access token for security. Click your user icon (top right of the side panel) then click "Edit profile". This gives you a new side bar. Click "Access tokens" in that side bar, then "Add new token" in the top left. Your token needs a name, and you need to check the "read_repository" and "write_repository" scopes. Then click "create token". 
+
+**Important: you will only be shown your access token once!** Keep it somewhere safe, e.g. on your phone. You can issue a new token if you lose it, but you'll need to repeat the above steps. 
+
+# Using our git repositories
+
+**Note:** We will be maintaining 2 git repositories for this course. The first one you've already created, and that's where you will get code from our GitHub page (referred to here as "lab code"). The second will be the one you put your code into for pushing to GitLab (called "submission code". There is a workflow below in case you get confused. 
+
+1. The first thing to do is create a new folder inside `~/[ROS2_ws]/src/` for your submission code
+2. Copy the `minitask_` folders from the lab code folder into your submission code folder
+3. Open your submission code folder in the terminal (you can right-click in the window, then "Open in terminal")
+4. Run the command `git init`. This creates a new git repository in your submission code folder
+5. Run the command `git remote add origin https://projects.cs.nott.ac.uk/[your_repo].git` (copy it from the readme on GitLab to avoid mistakes)
+6. Run `git branch -M main`
+7. Run `git add -A`: this adds all new file in the git repo to the next commit
+8. Run `git commit -m "First commit"` to add a commit message to the next commit
+9. Run `git push -uf origin main`
+    9a. This will ask for your username, which is your IT username (the start of your university email)
+    9b. The password is the access token we created earlier
+
+You should get a message ending with "Branch 'main' set up to track remote branch 'main' from 'origin'" if your commit was successful; congratulations! 
+
+# Git workflow
+
+![Flowchart of the suggested git workflow](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/git%20workflow.png)
 
 # Useful links
 [Download git and access git tutorials](https://git-scm.com/) 
