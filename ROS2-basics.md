@@ -14,11 +14,11 @@ ROS2 is already installed on the lab machines, however you will find it helpful 
 1. Open a terminal, and type `nano ~/.bashrc`
 2. Use your arrow keys to move to the end of the file
 3. Add the following lines to the end of the file:
-  * `source /opt/ros/humble/setup.bash`
-  * `source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
-  * `export ROS_DOMAIN_ID=30 #TURTLEBOT3`
-  * `export TURTLEBOT3_MODEL=waffle`
-  * `source /usr/share/gazebo/setup.bash`
+   * `source /opt/ros/humble/setup.bash`
+   * `source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
+   * `export ROS_DOMAIN_ID=30 #TURTLEBOT3`
+   * `export TURTLEBOT3_MODEL=waffle`
+   * `source /usr/share/gazebo/setup.bash`
 4. Press `ctrl + x` on your keyboard, then Y, then Enter
 5. In your terminal, type `source ~/.bashrc`
 
@@ -38,10 +38,24 @@ We will leave this open for the rest of this tutorial. It's important to make su
 ## Exploring Nodes, Topics and Messages
 ROS2 predominantly uses a publisher/subscriber architecture for communication. We will go into more detail in the lectures, but for now it's easy to understand "nodes" as "tasks the robot will achieve", "topics" as channels of communication between tasks, and "messages" as the type of information sent on the channels. A simple example of how these concepts works is below, using a node that runs the robot's LIDAR and a node that runs the robot's movement: 
 
+![An example of nodes communicating](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/Node%20example.png)
 
+In the same terminal window you are running Gazebo from, open up a new "tab" by pressing the "+" button in the top-left corner (shown in the image below):
+
+![Image showing new terminal tab button](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/New%20terminal.png)
+
+In this new terminal tab, run the command `rqt`. RQT is a tool that allows us to visualise different elements of our ROS system. In this case, we will set it up to show us the nodes and topics actively publishing. You will need to press `Plugins > Introspection > Node Graph` in the top bar of RQT. Select your check-boxes to match the image below and press the refresh button. 
+
+In RQT, the circles are nodes and the rectangles are topics. You will need to use the terminal to find out what message type is used by each topic. In a new terminal tab (so keeping RQT open) run the command `ros2 topic list -t`. 
+
+You can use RQT to learn about each message type. In the top bar of RQT, select `Plugins > Topics > Message Type Browser`. You can use the drop-down boxes in the new view to select the message package, then the message type. You need to press the "+" button to add the message to your view. There is an example below for the Twist message:
+
+You should use the links in the section at the bottom of this page to learn more about nodes, topics, and messages. 
 
 ## Teleoperating the TurtleBot 
-`ros2 run turtlebot3_teleop teleop_keyboard`
+Teleoperation lets us drive the robot around, like a remote-controlled car. Close the terminal tab running RQT, and open a new terminal tab. Then run `ros2 run turtlebot3_teleop teleop_keyboard`. You need to keep this window focused as you press the buttons on your keyboard, and you will need to be able to see Gazebo to see the robot move. Each press of the keyboard key increases the velocity of the robot. 
+
+When you've finished driving your robot around, close all the terminal tabs. Congratulations, you've now finished this section! The next section should also be completed in B85, and will instruct you in using the real robot. The rest of the sections cover options for using ROS2 on your own machines. 
 
 # Using the real robots
 
@@ -57,6 +71,10 @@ ROS2 predominantly uses a publisher/subscriber architecture for communication. W
 [Linux commands cheat sheet](https://phoenixnap.com/kb/wp-content/uploads/2023/11/linux-commands-cheat-sheet-pdf.pdf)
 
 [ROS2 Humble tutorials](https://docs.ros.org/en/humble/Tutorials.html)
+
+[Understanding nodes](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html)
+
+[Understanding topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html)
 
 [TurtleBot3 quick-start guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/)
 
