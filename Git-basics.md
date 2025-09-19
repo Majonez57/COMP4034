@@ -11,7 +11,7 @@ Git is installed on all lab machines in CS, including in B85. You may wish to in
 
 There a few similarly-named tools that we'll be using and talking about in this tutorial, so you may find these definitions handy:
 * **git** is the name of the version control tool itself. It's what provides you with the git commands we'll be using.
-* **GitHub** is the name of the website that the COMP4034 tutorials are hosted on (this website!). It is a website that implements git protocols and provides repositories (places to store your code).
+* **GitHub** is the name of the website that the COMP4034 tutorials are hosted on (this website!). It is a website that implements git protocols and provides repositories. We will use GitHub as a student-facing interface, however you will not store your code in private GitHub accounts. Instead you will use GitLab (see below).
 * **GitLab** is the Computer Science internal git server. It's like GitHub, but private and accessible only to CS staff and students. You will be given a team space where you can create a repository for your code. 
 
 # Cloning a git repository
@@ -20,18 +20,18 @@ There a few similarly-named tools that we'll be using and talking about in this 
 The first step when working with git is often to use `git clone`. This creates a copy of a remote (on the Internet) repository on your local machine. Follow these steps to get a copy of the COMP4034 code onto your machine:
 1. Open a terminal window (you can find the terminal by clicking the grid of 9 dots in the bottom left of the screen)
 2. You need to move into the directory where you want the code to go. This will be inside the `src` folder of your ROS2 workspace. In the terminal, type `cd ~/[ROS2_ws]/src/` and press the Enter key
-3. Now in the terminal, type `git clone https://github.com/RobotTeaching/COMP4034_AUT_2526.git` and press Enter
+3. Now in the terminal, type `git clone https://github.com/RobotTeaching/COMP4034.git` and press Enter
 
 Congratulations! You have successfully cloned the code from our GitHub onto your local machine. This is a good opportunity to practice your command line skills ;) try exploring your newly-downloaded repository using `cd` to change directories and `ls` to list directory contents. 
 
 # Making a new repository in GitLab
-**STOP!** Before you complete this section you will need access to [GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to GitLab to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u). We will be assigning GitLab projects to teams later in the term, but to complete this section choose one person's account. 
+**STOP!** Before you complete this section you will need access to [GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to GitLab to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u). We will be assigning GitLab projects to teams later in the term, but to complete this section just work on your personal account. 
 
 1. The first thing you need to do is create a new project. From the left side panel choose "Projects", and then click the "New project" button in the top right corner of the screen. 
-2. Select "Create blank project"
-3. Name the project something sensible (like "COMP4034 git basics")
-4. In the "group or namespace" drop-down, select your username 
-5. Leave the rest of the settings as they are, and click "create project"
+1. Select "Create blank project"
+1. Name the project something sensible (like "COMP4034 git basics")
+1. In the "group or namespace" drop-down, select your username 
+1. Leave the rest of the settings as they are, and click "create project"
 
 Move into that project. A readme will have been created with some instructions in, under the heading "Add your files". Let's explore what each of these commands do before we run them.
 
@@ -54,16 +54,16 @@ We also need to set up an access token for security. Click your user icon (top r
 **Note:** We will be maintaining 2 git repositories for this course. The first one you've already created, and that's where you will get code from our GitHub page (referred to here as "lab code"). The second will be the one you put your code into for pushing to GitLab (called "submission code". There is a workflow below in case you get confused. 
 
 1. The first thing to do is create a new folder inside `~/[ROS2_ws]/src/` for your submission code
-2. Copy the `minitask_` folders from the lab code folder into your submission code folder
-3. Open your submission code folder in the terminal (you can right-click in the window, then "Open in terminal")
-4. Run the command `git init`. This creates a new git repository in your submission code folder
-5. Run the command `git remote add origin https://projects.cs.nott.ac.uk/[your_repo].git` (copy it from the readme on GitLab to avoid mistakes)
-6. Run `git branch -M main`
-7. Run `git add -A`: this adds all new file in the git repo to the next commit
-8. Run `git commit -m "First commit"` to add a commit message to the next commit
-9. Run `git push -uf origin main`
-    9a. This will ask for your username, which is your IT username (the start of your university email)
-    9b. The password is the access token we created earlier
+1. Copy the `minitask_` folders from the lab code folder into your submission code folder
+1. Open your submission code folder in the terminal (you can right-click in the window, then "Open in terminal")
+1. Run the command `git init`. This creates a new git repository in your submission code folder
+1. Run the command `git remote add origin https://projects.cs.nott.ac.uk/[your_repo].git` (copy it from the readme on GitLab to avoid mistakes)
+1. Run `git branch -M main`
+1. Run `git add -A`: this adds all new file in the git repo to the next commit
+1. Run `git commit -m "First commit"` to add a commit message to the next commit
+1. Run `git push -uf origin main`
+   - This will ask for your username, which is your IT username (the start of your university email)
+   - The password is the access token we created earlier
 
 You should get a message ending with "Branch 'main' set up to track remote branch 'main' from 'origin'" if your commit was successful; congratulations! 
 
