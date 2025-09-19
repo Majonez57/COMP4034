@@ -1,13 +1,13 @@
 # Introduction to ROS2 
 **Before you start:** we will be using the Linux command line during this module. If you are not familiar with the command line, you can find resources at the bottom of this tutorial to help you - as you work through the tutorial, make sure to look up any commands you're not familiar with.
 
-COMP4034 uses ROS2 Humble Hawksbill (or just "Humble", for short) as the middleware for controlling our robots. Humble is installed on all of the B85 lab machines already, and there are instructions later on this page for running Humble on your own machines (so you can work on code outside of the labs). This introduction to ROS2 is designed to compliment the lecture on ROS2 - this tutorial will cover the practical fundamentals, whereas the lecture will dive deeper into the inner workings of ROS2 to build your understanding. 
+COMP4034 uses ROS2 Humble Hawksbill (or just "Humble", for short) as the middleware for controlling our robots. Humble is installed on all of the B85 lab machines already, and there are instructions later on this page for running Humble on your own machines (so you can work on code outside of the labs). This introduction to ROS2 is designed to complement the lecture on ROS2: this tutorial will cover the practical fundamentals, whereas the lecture will dive deeper into the inner workings of ROS2 to build your understanding. 
 
-This first section is designed to be completed in B85. In this section, we will cover:
+This tutorial is designed to be completed in B85. In this tutorial, we will cover:
 1. Some initial setup for your B85 workstation 
-2. How to run the TurtleBot simulation 
-3. The 3 key ROS2 concepts - nodes, topics, and messages
-4. How to teleoperate (drive around) the TurtleBot in simulation 
+1. How to run the TurtleBot simulation 
+1. The 3 key ROS2 concepts - nodes, topics, and messages
+1. How to teleoperate (drive around) the TurtleBot in simulation 
 
 ## Initial setup
 ROS2 is already installed on the lab machines, however you will find it helpful to edit your `.bashrc` file on these machines to make using ROS2 easier:
@@ -44,16 +44,16 @@ In the same terminal window you are running Gazebo from, open up a new "tab" by 
 
 ![Image showing new terminal tab button](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/New%20terminal.png)
 
-In this new terminal tab, run the command `rqt`. RQT is a tool that allows us to visualise different elements of our ROS system. In this case, we will set it up to show us the nodes and topics actively publishing. You will need to press `Plugins > Introspection > Node Graph` in the top bar of RQT. Select your check-boxes to match the image below and press the refresh button. 
+In this new terminal tab, run the command `rqt`. RQT is a tool that allows us to visualise different elements of our ROS system. In this instance, we will set it up to show us the nodes and topics actively publishing. You will need to press `Plugins > Introspection > Node Graph` in the top bar of RQT. Select your check-boxes to match the image below and press the refresh button. 
 
-In RQT, the circles are nodes and the rectangles are topics. You will need to use the terminal to find out what message type is used by each topic. In a new terminal tab (so keeping RQT open) run the command `ros2 topic list -t`. 
+In RQT, the circles are nodes and the rectangles are topics. You will need to use the terminal to find out what message type is used by each topic. Open a new terminal tab (so that you keeping RQT running in the background) run the command `ros2 topic list -t`. 
 
 You can use RQT to learn about each message type. In the top bar of RQT, select `Plugins > Topics > Message Type Browser`. You can use the drop-down boxes in the new view to select the message package, then the message type. You need to press the "+" button to add the message to your view. There is an example below for the Twist message:
 
-You should use the links in the section at the bottom of this page to learn more about nodes, topics, and messages. 
+You should use the useful links at the bottom of this page to learn more about nodes, topics, and messages. 
 
 ## Teleoperating the TurtleBot 
-Teleoperation lets us drive the robot around, like a remote-controlled car. Close the terminal tab running RQT, and open a new terminal tab. Then run `ros2 run turtlebot3_teleop teleop_keyboard`. You need to keep this window focused as you press the buttons on your keyboard, and you will need to be able to see Gazebo to see the robot move. Each press of the keyboard key increases the velocity of the robot. 
+Teleoperation lets us drive the robot around, like a remote-controlled car. Close the terminal tab running RQT, and open a new terminal tab. Then run `ros2 run turtlebot3_teleop teleop_keyboard`. You need to keep this window focused as you press the buttons on your keyboard, and you will need to be able to see Gazebo to see the robot move. This command runs a node (a simple program) that publishes `Twist` commands to drive the robot based on which key you press. Each press of the keyboard key increases the velocity of the robot. As you can see [here](https://docs.ros2.org/foxy/api/geometry_msgs/msg/Twist.html), a Twist message is a data type which contains two [geometry_msgs/msg/Vector3](https://docs.ros2.org/foxy/api/geometry_msgs/msg/Vector3.html) objects named `linear` and `angular`, which are respectively the linear and angular velocity commands you send to the motors. At each key press, you are basically incrementing the velocity values.
 
 When you've finished driving your robot around, close all the terminal tabs. Congratulations, you've now finished this section! The next section should also be completed in B85, and will instruct you in using the real robot. The rest of the sections cover options for using ROS2 on your own machines. 
 
