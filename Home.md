@@ -2,11 +2,11 @@ Welcome to the COMP4034 wiki! We will be using this space as a "lab book" - a se
 
 ## Suggested working order
 We suggest you work through the wiki in the following order:
-1. ROS2 basics
-2. Git basics 
-3. Minitask 1 - publish, subscribe, and go!
-4. Minitask 2 - robot behaviours
-5. Minitask 3 - robot vision
+1. [[Git basics]]
+1. [[ROS2 basics]]
+1. [[Minitask 1]] - publish, subscribe, and go!
+1. [[Minitask 2]] - robot behaviours
+1. [[Minitask 3]] - robot vision
  
 But this is not a strict order. If you are already familiar with git, you can skip over that section However, make note that you are required to use the CS GitLab to collaborate with your team mate and submit your programs for all your practical work! 
 
