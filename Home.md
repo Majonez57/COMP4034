@@ -24,3 +24,4 @@ You need to observe lab safety procedures at all time. Students who do not follo
 * LiPos should be taken from the "charged" bag, and put into the "discharged" bag after use
 
 ## Discussions tab
+We invite you to use the Discussions tab (in the same bar as the Wiki tab) to discuss issues relating to your work on the practical lab tasks. TAs will routinely monitor this tab to pick up questions - and if you have a question, it's likely another classmate does too, so don't be afraid to ask! Please also answer each other's questions. We will also use your questions and answers to build an FAQ for this module.
