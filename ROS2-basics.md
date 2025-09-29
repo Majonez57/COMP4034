@@ -55,7 +55,7 @@ You should use the useful links at the bottom of this page to learn more about n
 ## Teleoperating the TurtleBot 
 Teleoperation lets us drive the robot around, like a remote-controlled car. Close the terminal tab running RQT, and open a new terminal tab. Then run `ros2 run turtlebot3_teleop teleop_keyboard`. You need to keep this window focused as you press the buttons on your keyboard, and you will need to be able to see Gazebo to see the robot move. This command runs a node (a simple program) that publishes `Twist` commands to drive the robot based on which key you press. Each press of the keyboard key increases the velocity of the robot. As you can see [here](https://docs.ros2.org/foxy/api/geometry_msgs/msg/Twist.html), a Twist message is a data type which contains two [geometry_msgs/msg/Vector3](https://docs.ros2.org/foxy/api/geometry_msgs/msg/Vector3.html) objects named `linear` and `angular`, which are respectively the linear and angular velocity commands you send to the motors. At each key press, you are basically incrementing the velocity values.
 
-When you've finished driving your robot around, close all the terminal tabs. Congratulations, you've now finished this section! The next section should also be completed in B85, and will instruct you in using the real robot. The rest of the sections cover options for using ROS2 on your own machines. 
+When you've finished driving your robot around, close all the terminal tabs. Congratulations, you've now finished this section! You should now move onto the page "Using real robots". 
 
 # Useful links
 [Using the Ubuntu terminal](https://help.ubuntu.com/community/UsingTheTerminal)
