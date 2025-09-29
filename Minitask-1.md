@@ -57,4 +57,5 @@ This type of movement is called **closed-loop control**, as you will have learnt
 
 ## Resources
 [Writing a publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html#write-the-publisher-node)
+
 [Writing a subscriber node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html#write-the-subscriber-node)
