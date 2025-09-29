@@ -11,8 +11,11 @@ By the end of this minitask, you should be able to:
 ## Move your TurtleBot (publishing Twist messages)
 ### Step 1: understanding the skeleton code
 The skeleton code you downloaded contains some very basic ROS2 code for moving your robot forwards. Find the `minitask1.py` file in the folder structure and open it in a code or text editor. You should recall from ROS2 Basics that robots move when `Twist` messages are published on the `/cmd_vel` topic, and that `Twist` messages contain a linear and angular component. 
+
 ❓ Find where the Twist message is defined in the code
+
 ❓ Find out which component of the angular vector (_x_, _y_, or _z_) you need to change to make your robot turn
+
 ❓ Finally, comment the code (ignoring lines 47-49 for now) to ensure you have a good understanding of what it does. You can use the resources at the bottom of the page
 
 ### Step 2: running the code in simulation
@@ -21,6 +24,7 @@ You can follow the instructions in ROS2 Basics to start the TurtleBot simulation
 * Run the following command: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
 
 Then, in a new terminal tab, you need to run the skeleton code: `cmd here`
+
 ❓ Does the code do what you expected?
 
 Stop the code running (`ctrl + c` in the terminal running the code). 
@@ -36,7 +40,9 @@ You'll notice that your robot's square starts off well, but then gets a bit wobb
 
 ### Step 1: understanding the `/odom` subscriber
 Let's look at the `odom_callback` method in `minitask_1.py`. You'll have noticed some information from this method being printed when you run the code. 
+
 ❓ Use the resources below to comment this piece of code, so you understand how the subscriber works
+
 ❓ Don't forget you can use RQT to find out more about the message type! 
 
 ### Step 2: driving around in a (better) square 🤖
