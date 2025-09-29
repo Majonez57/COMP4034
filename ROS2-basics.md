@@ -50,6 +50,8 @@ In RQT, the circles are nodes and the rectangles are topics. You will need to us
 
 You can use RQT to learn about each message type. In the top bar of RQT, select `Plugins > Topics > Message Type Browser`. You can use the drop-down boxes in the new view to select the message package, then the message type. You need to press the "+" button to add the message to your view. There is an example below for the Twist message:
 
+![A view of RQT showing Twist message information](https://github.com/RobotTeaching/COMP4034/blob/main/images/RQT%20messages%20example.png)
+
 You should use the useful links at the bottom of this page to learn more about nodes, topics, and messages. 
 
 ## Teleoperating the TurtleBot 
