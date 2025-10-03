@@ -1,6 +1,6 @@
 Minitask 1 is all about moving your robot! You will learn how to use Twist messages to drive your robot in a square, then how to use odometry information to refine your solution. 
 
-**Before you begin:** make sure you have cloned the git repo so you have the minitask1 skeleton code (refer back to Git basics if you need to).
+**Before you begin:** make sure you have cloned the git repo so you have the minitask1 skeleton code (refer back to Git basics if you need to). 
 
 ## Goals
 By the end of this minitask, you should be able to:
@@ -23,14 +23,16 @@ You can follow the instructions in ROS2 Basics to start the TurtleBot simulation
 * In your terminal, navigate to your workspace using `cd turtlebot_ws`
 * Run the following command: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
 
-Then, in a new terminal tab, you need to run the skeleton code: `cmd here`
+Then, in a new terminal tab, you need to build the skeleton code. Since this is the first time you're using ROS2, start by running `colcon build` (this make take a while, start thinking about your strategy for driving in a square while you're waiting!)
+
+Now you can run your code: `ros2 run minitask_1 minitask1.py`
 
 ❓ Does the code do what you expected?
 
 Stop the code running (`ctrl + c` in the terminal running the code). 
 
 ### Step 3: driving around in a square 🤖
-Now, make some changes to the code so that your robot drives around in a square. You'll need to think about how you'll continuously drive forwards, and how you'll turn. 
+Now, make some changes to the code so that your robot drives around in a square. You'll need to think about how you'll continuously drive forwards for a distance, and how you'll turn. 
 
 We call this type of movement **open-loop control**, which you will have learnt about in the lectures. 
 
@@ -52,8 +54,6 @@ Let's look at the `odom_callback` method in `minitask_1.py`. You'll have noticed
 This type of movement is called **closed-loop control**, as you will have learnt about in the lecture.
 
 ❗Show a lab assistant your closed-loop control running in simulation when you're happy with it.
-
-## Running your code on the physical robot
 
 ## Resources
 [Writing a publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html#write-the-publisher-node)
