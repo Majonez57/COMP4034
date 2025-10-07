@@ -24,3 +24,17 @@ Follow steps 3.1.3 to 3.1.5 from the [Quick Start Guide](https://emanual.robotis
 Follow all steps in the [Simulation Guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/). 
 
 If you can run the simulation, you have successfully installed everything!
+
+##(Optional) Step 4: Updating the Bash File
+1. Open a terminal, and type `nano ~/.bashrc`
+2. Use your arrow keys to move to the end of the file
+3. Add the following lines to the end of the file:
+   * `source /opt/ros/humble/setup.bash`
+   * `source ~/ros2_ws/install/setup.bash` 
+   * `export ROS_DOMAIN_ID=30 #TURTLEBOT3`
+   * `export TURTLEBOT3_MODEL=waffle`
+   * `source /usr/share/gazebo/setup.bash`
+4. Press `ctrl + x` on your keyboard, then Y, then Enter
+5. In your terminal, type `source ~/.bashrc`
+
+This will make sure everything you need for ROS2 will be initialised whenever you open a new terminal. 
