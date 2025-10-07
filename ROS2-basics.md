@@ -10,43 +10,34 @@ COMP4034 uses ROS2 Humble Hawksbill (or just "Humble", for short) as the middlew
 1. How to teleoperate (drive around) the TurtleBot in simulation 
 
 ## Initial setup
-ROS2 is already installed on the lab machines, however you will find it helpful to edit your `.bashrc` file on these machines to make using ROS2 easier:
-1. Open a terminal, and type `nano ~/.bashrc`
-2. Use your arrow keys to move to the end of the file
-3. Add the following lines to the end of the file:
-   * `source /opt/ros/humble/setup.bash`
-   * `source ~/turtlebot3_ws/install/setup.bash` (nb: check ws location on lab machines)
-   * `export ROS_DOMAIN_ID=30 #TURTLEBOT3`
-   * `export TURTLEBOT3_MODEL=waffle`
-   * `source /usr/share/gazebo/setup.bash`
-4. Press `ctrl + x` on your keyboard, then Y, then Enter
-5. In your terminal, type `source ~/.bashrc`
+ROS2 is already installed on the lab machines and runs inside a Docker container. You will need to start the container every time you sign-in to the lab machines. 
+1. Open a terminal, and `cd ~/COMP4034/src`
+2. In your terminal, open VSCode with `code .` (note the full-stop! This allows VSCode to run and you to continue using the terminal)
+3. In your terminal, type `xhost +local:docker`. You will get a message that local network connections have been added to the access control list if this is successful 
+4. Inside VSCode, press `ctrl + shift + p` on your keyboard and then search and select "Dev Containers: Reopen in Container"
 
-This will make sure everything you need for ROS2 will be initialised whenever you open a new terminal. 
+If this is successful, you will see a new terminal prompt open inside VSCode that's pointing to `/home/ros2_ws`. This is the terminal where you will run your ROS2 commands. You can check your setup so far by typing `ros2 topic list` into this terminal and checking it returns some topics.
 
 ## Running the TurtleBot simulation 
-You can now run the TurtleBot simulation to check your install. 
-1. In your terminal, navigate to your workspace using `cd turtlebot_ws`
-2. Run the following command: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
+You can now run the TurtleBot simulation. 
+1. Run the following command inside the VSCode terminal: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
 
 Gazebo (the TurtleBot simulation software) might take a few minutes to launch the first time. Once it's launched, it should open the world below:
 
 ![Gazebo TurtleBot3 World](https://emanual.robotis.com/assets/images/platform/turtlebot3/simulation/gazebo_world.png)
 
-We will leave this open for the rest of this tutorial. It's important to make sure you don't close the terminal running Gazebo, else the simulation will close and you'll need to restart it. 
+We will leave this open for the rest of this tutorial. It's important to make sure you don't close the terminal running Gazebo, else the simulation will close and you'll need to restart it. You can also ignore the warning that Gazebo displays about reaching EoL. 
 
 ## Exploring Nodes, Topics and Messages
 ROS2 predominantly uses a publisher/subscriber architecture for communication. We will go into more detail in the lectures, but for now it's easy to understand "nodes" as "tasks the robot will achieve", "topics" as channels of communication between tasks, and "messages" as the type of information sent on the channels. A simple example of how these concepts works is below, using a node that runs the robot's LIDAR and a node that runs the robot's movement: 
 
 ![An example of nodes communicating](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/Node%20example.png)
 
-In the same terminal window you are running Gazebo from, open up a new "tab" by pressing the "+" button in the top-left corner (shown in the image below):
-
-![Image showing new terminal tab button](https://github.com/RobotTeaching/COMP4034_AUT_2526/blob/main/images/New%20terminal.png)
+Go back to VSCode and open a new terminal - click the "+" sign at the right of the bar where "PROBLEMS | OUTPUT | DEBUG CONSOLE | ..." are displayed.
 
 In this new terminal tab, run the command `rqt`. RQT is a tool that allows us to visualise different elements of our ROS system. In this instance, we will set it up to show us the nodes and topics actively publishing. You will need to press `Plugins > Introspection > Node Graph` in the top bar of RQT. Select your check-boxes to match the image below and press the refresh button. 
 
-In RQT, the circles are nodes and the rectangles are topics. You will need to use the terminal to find out what message type is used by each topic. Open a new terminal tab (so that you keeping RQT running in the background) run the command `ros2 topic list -t`. 
+In RQT, the circles are nodes and the rectangles are topics. You will need to use the terminal to find out what message type is used by each topic. Open a new terminal tab in VSCode (so that you keeping RQT running in the background) run the command `ros2 topic list -t`. 
 
 You can use RQT to learn about each message type. In the top bar of RQT, select `Plugins > Topics > Message Type Browser`. You can use the drop-down boxes in the new view to select the message package, then the message type. You need to press the "+" button to add the message to your view. There is an example below for the Twist message:
 
@@ -60,6 +51,7 @@ Teleoperation lets us drive the robot around, like a remote-controlled car. Clos
 When you've finished driving your robot around, close all the terminal tabs. Congratulations, you've now finished this section! You should now move onto the page "Using real robots". 
 
 # Useful links
+
 [Using the Ubuntu terminal](https://help.ubuntu.com/community/UsingTheTerminal)
 
 [Linux commands cheat sheet](https://phoenixnap.com/kb/wp-content/uploads/2023/11/linux-commands-cheat-sheet-pdf.pdf)
