@@ -24,7 +24,9 @@ You can check your setup so far by typing `ros2 topic list` into this terminal a
 You can now run the TurtleBot simulation. 
 1. Run the following command inside the VSCode terminal: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
 
-Gazebo (the TurtleBot simulation software) might take a few minutes to launch the first time. Once it's launched, it should open the world below:
+**Important notes about Gazebo** Gazebo (the TurtleBot simulation software) might take a few minutes to launch the first time as it loads in the world file. You may also find it doesn't open successfully the first time, due to the "spawn service" being unavailable. This is a strangeness with Gazebo itself trying to use a service before Gazebo has started it properly (!) - if this happens, `ctrl+c` in the terminal running Gazebo and try launching it again. 
+
+Once it's successfully launched, it should open the world below:
 
 ![Gazebo TurtleBot3 World](https://emanual.robotis.com/assets/images/platform/turtlebot3/simulation/gazebo_world.png)
 
