@@ -4,6 +4,7 @@ Minitask 1 is all about moving your robot! You will learn how to use Twist messa
 Make sure you have cloned the git repo so you have the minitask1 skeleton code (refer back to Git basics if you need to) into the `/home/ros2_ws/src` folder on the lab machine containers:
 1. Bring up the Docker container on the B85 lab machine (follow ROS2 Basics if you need a reminder, or check the readme in the `~/COMP4034/src` folder on the lab machine)
 2. In a VSCode terminal, `cd src` then run `git clone https://github.com/RobotTeaching/COMP4034.git` 
+3. In the same VSCode terminal, once the clone has completed, try running `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`. There's a strangeness with Gazebo where it tries to use services before it's started them, so the "spawn service" may fail. If it does, `ctrl+c` in the terminal and launch Gazebo again (this time, it should have already started the service from the last time!)
 
 # Goals
 By the end of this minitask, you should be able to:
