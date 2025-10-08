@@ -16,7 +16,9 @@ ROS2 is already installed on the lab machines and runs inside a Docker container
 3. In your terminal, type `xhost +local:docker`. You will get a message that local network connections have been added to the access control list if this is successful 
 4. Inside VSCode, press `ctrl + shift + p` on your keyboard and then search and select "Dev Containers: Reopen in Container"
 
-If this is successful, you will see a new terminal prompt open inside VSCode that's pointing to `/home/ros2_ws`. This is the terminal where you will run your ROS2 commands. You can check your setup so far by typing `ros2 topic list` into this terminal and checking it returns some topics.
+If this is successful, you will see a new terminal prompt open inside VSCode that's pointing to `/home/ros2_ws`. This is the terminal where you will run your ROS2 commands. Start by running `source /opt/ros/humble/setup.bash`.
+
+You can check your setup so far by typing `ros2 topic list` into this terminal and checking it returns some topics (if nothing else is running, you should see `/rosout` and `parameter_events`).
 
 ## Running the TurtleBot simulation 
 You can now run the TurtleBot simulation. 
