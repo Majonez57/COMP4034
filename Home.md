@@ -1,6 +1,6 @@
 Welcome to the COMP4034 wiki! We will be using this space as a "lab book" - a set of exercises for you to work through to learn how to control the TurtleBot with ROS2. We call these exercises "minitasks". There are three minitasks that you should complete by (date) so that you are ready for the release of the final coursework. 
 
-##Using ROS outside of the labs
+## Using ROS outside of the labs
 We **strongly** recommend you set up an installation of ROS on your own machine, since B85 is only available during your timetabled lab slots. This will allow you to work on your code in simulation, before you try it on the real robots in the lab. You can use the page "ROS on your own machine" as a guide.
 
 ## Suggested working order
@@ -28,3 +28,6 @@ You need to observe lab safety procedures at all time. Students who do not follo
 
 ## Discussions tab
 We invite you to use the Discussions tab (in the same bar as the Wiki tab) to discuss issues relating to your work on the practical lab tasks. TAs will routinely monitor this tab to pick up questions - and if you have a question, it's likely another classmate does too, so don't be afraid to ask! Please also answer each other's questions. We will also use your questions and answers to build an FAQ for this module.
+
+## COMP4034 Quote Book 
+"That's not an error, that's how you know it's working!" - Adrian
