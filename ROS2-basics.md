@@ -18,6 +18,8 @@ ROS2 is already installed on the lab machines and runs inside a Docker container
 
 If this is successful, you will see a new terminal prompt open inside VSCode that's pointing to `/home/ros2_ws`. This is the terminal where you will run your ROS2 commands. Start by running `source /opt/ros/humble/setup.bash`.
 
+You will also need to build your packages by running `colcon build`, then `source install/setup.bash`.
+
 You can check your setup so far by typing `ros2 topic list` into this terminal and checking it returns some topics (if nothing else is running, you should see `/rosout` and `parameter_events`).
 
 ## Running the TurtleBot simulation 
