@@ -24,7 +24,7 @@ The skeleton code you downloaded contains some very basic ROS2 code for moving y
 
 ## Step 2: running the code in simulation
 You can follow the instructions in ROS2 Basics to start the TurtleBot simulation:
-* In your terminal, navigate to your workspace using `cd turtlebot_ws`
+* In your terminal, navigate to your workspace using `cd ros2_ws`
 * Run the following command: `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`
 
 Then, in a new terminal tab, you need to build the skeleton code. Since this is the first time you're using ROS2, start by running `colcon build` (this make take a while, start thinking about your strategy for driving in a square while you're waiting!). When the build has finished, `cd install` then `source setup.bash`, then `cd ..` to get back to the src folder.
