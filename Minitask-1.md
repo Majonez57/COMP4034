@@ -29,7 +29,7 @@ You can follow the instructions in ROS2 Basics to start the TurtleBot simulation
 
 Then, in a new terminal tab, you need to build the skeleton code. Since this is the first time you're using ROS2, start by running `colcon build` (this make take a while, start thinking about your strategy for driving in a square while you're waiting!). When the build has finished, `cd install` then `source setup.bash`, then `cd ..` to get back to the src folder.
 
-Now you can run your code: `ros2 run minitask_1 minitask1.py`
+Now you can run your code: `ros2 run minitask_1 minitask1`
 
 ❓ Does the code do what you expected?
 
