@@ -53,6 +53,8 @@ Let's look at the `odom_callback` method in `minitask_1.py`. You'll have noticed
 
 ❓ Don't forget you can use RQT to find out more about the message type! 
 
+**Note about quaternions:** you'll see that the message type `Pose` uses quaternions to represent rotation. You don't need to understand what a quaternion is or how it works (unless you want to!) and instead you'll want to translate the quaternion into Euler 
+
 ## Step 2: driving around in a (better) square 🤖
 1. Save a copy of your old code for driving in a square. You will need to submit this file to GitLab
 2. Edit the code you are running to use the odometry information. The goal is to get the robot to drive in the neatest square possible, by using the odometry information to correct any drift 
