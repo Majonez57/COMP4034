@@ -1,4 +1,7 @@
 # Using the real robots
+## Before you start
+You cannot run Gazebo and the real robot at the same time. Before you turn on your robot, make sure Gazebo is closed. (The reverse of this is also true - turn your robot off before you try and use the simulation again!)
+
 ## Starting the robot
 Before you can get started with your robot, you'll need a battery and to turn the robot on (this may seem obvious, but you'd be surprised!) 
 
