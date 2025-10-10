@@ -6,7 +6,7 @@ If your robot does not have a battery plugged in (check the red and black cable 
 
 Now, turn your robot on. There is a switch on the blue OpenCR board on the robot's middle plate - it should be roughly central and just underneath the RealSense camera. When you flip this switch, the board will light up and the Lidar will start spinning. Your robot will also sing a little song! 
 
-The robots don't have a visual output, so the easiest way to check when the robot finishes its boot sequence and becomes available is to run `ros2 topic echo /cmd_vel` in a Docker terminal. When `/cmd_vel` starts picking up messages, your robot is ready to go! 
+The robots don't have a visual output, so the easiest way to check when the robot finishes its boot sequence and becomes available is to run `ros2 topic list` in a Docker terminal. You may need to run it a few times while the robot boots up (try every few seconds). When you can see the topic `/cmd_vel`, your robot is ready to go! 
 
 ## Turning the robot off
 Turning the robot off is the reverse sequence of booting it up. Firstly, make sure you have stopped running any code on the robot by `ctrl+c` in any terminals running. 
