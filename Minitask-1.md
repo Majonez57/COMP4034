@@ -38,6 +38,8 @@ Stop the code running (`ctrl + c` in the terminal running the code).
 ## Step 3: driving around in a square 🤖
 Now, make some changes to the code so that your robot drives around in a square. You'll need to think about how you'll continuously drive forwards for a distance, and how you'll turn. 
 
+**Hint:** linear velocity is in metres/second, angular velocity is in radians/second.
+
 When you make changes to the code, you'll need to rebuild. You can build only your minitask_1 package using `colcon build --packages-select minitask_1`. Make sure you re-source `setup.bash` from the `install` folder as well! 
 
 We call this type of movement **open-loop control**, which you will have learnt about in the lectures. 
