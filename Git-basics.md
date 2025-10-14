@@ -53,7 +53,9 @@ We also need to set up an access token for security. Click your user icon (top r
 
 **Note:** We will be maintaining 2 git repositories for this course. The first one you've already created, and that's where you will get code from our GitHub page (referred to here as "lab code"). The second will be the one you put your code into for pushing to GitLab (called "submission code". There is a workflow below in case you get confused. 
 
-1. The first thing to do is create a new folder inside `~/[ROS2_ws]/src/` for your submission code
+**Note:** If you run into permissions issues when trying to do this in Docker, make sure you are in the right folder. You can only `git init` inside the `src` folder.
+
+1. The first thing to do is create a new folder inside `~/ros2_ws/src/` for your submission code
 1. Copy the `minitask_` folders from the lab code folder into your submission code folder
 1. Open your submission code folder in the terminal (you can right-click in the window, then "Open in terminal")
 1. Run the command `git init`. This creates a new git repository in your submission code folder
