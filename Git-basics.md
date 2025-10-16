@@ -24,8 +24,8 @@ The first step when working with git is often to use `git clone`. This creates a
 
 Congratulations! You have successfully cloned the code from our GitHub onto your local machine. This is a good opportunity to practice your command line skills ;) try exploring your newly-downloaded repository using `cd` to change directories and `ls` to list directory contents. 
 
-# Making a new repository in GitLab
-**STOP!** Before you complete this section you will need access to [GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to GitLab to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u). We will be assigning GitLab projects to teams later in the term, but to complete this section just work on your personal account. 
+# Making a new repository in CS GitLab
+**STOP!** Before you complete this section you will need access to [CS GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to GitLab to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u). We will be assigning GitLab projects to teams later in the term, but to complete this section just work on your personal account. 
 
 1. The first thing you need to do is create a new project. From the left side panel choose "Projects", and then click the "New project" button in the top right corner of the screen. 
 1. Select "Create blank project"
