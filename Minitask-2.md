@@ -13,6 +13,13 @@ By the end of this minitask, you should be able to:
 
 # Behaviour 1: obstacle avoidance with LIDAR 
 
+## Task 1: using the skeleton to understand LIDAR messages
+Firstly, start the TurtleBot simulation using `ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py`, then open up RQT using `rqt`. 
+
+In RQT, use the message type viewer (see Minitask1 if you need a refresher) to find the message type LaserScan. 
+
+Open up the skeleton code `minitask2.py` and find the callback method that processes the LIDAR data. There are 
+
 # Behaviour 2: wall-following with LIDAR 
 
 # Behaviour 3: random walk 
