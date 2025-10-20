@@ -90,3 +90,7 @@ There's one very important sim 2 real thing you will need to explore and fix bef
 
 ❓ How can you check this? 
 ❓ Which readings in particular might be different between the simulation and real life? 
+
+# Resources
+
+[Tutorial on ROS2 packages](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)
