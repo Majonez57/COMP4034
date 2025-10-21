@@ -8,7 +8,9 @@ Pull the code skeleton from our GitHub and move it into the right place in your 
 
 ❓ Explore the package and find what other files make reference to `minitsak2.py`, and change them. 
 
-🤖 Let's talk code structure. When writing ROS2 code, you should keep your sensor callbacks to **only** processing the incoming sensor data. The logic of what you do with that sensor data should go elsewhere, e.g. into some kind of control method. For this code, you can start by using the timer callback as the controller.
+🤖 Let's talk code structure:
+1. When writing ROS2 code, you should keep your sensor callbacks to **only** processing the incoming sensor data. The logic of what you do with that sensor data should go elsewhere, e.g. into some kind of control method. For this code, you can start by using the timer callback as the controller. 
+2. Each behaviour should be its own ROS2 node, in its own package. Consider this a stretch exercise for this task, and we'll cover this in more detail in the next minitask.
 
 # Goals
 By the end of this minitask, you should be able to:
@@ -91,6 +93,10 @@ There's one very important sim 2 real thing you will need to explore and fix bef
 ❓ How can you check this? 
 ❓ Which readings in particular might be different between the simulation and real life? 
 
+You can see what the robot is "seeing" using a tool called RViz, which can be launched by using `ros2 launch turtlebot_bringup rviz2.launch.py`. We'll be using this tool a lot going forwards, since it can show map data, LIDAR data, and camera data all through one interface. Spend some time getting familiar with it when you're testing your code on the real robot. 
+
 # Resources
 
 [Tutorial on ROS2 packages](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)
+
+[Tutorial on launch files](https://docs.ros.org/en/humble/Tutorials/Intermediate/Launch/Launch-Main.html)
