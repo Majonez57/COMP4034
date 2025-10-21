@@ -43,7 +43,11 @@ Move into that project. A readme will have been created with some instructions i
 
 `git push -uf origin main`: "git push" is the command used to move code from your local repository to your remote repository, and this command puts the code in the "main" branch. You can find out more about the "-uf" flag in the resources at the end of this page. 
 
+## Allowing force push
+
 Before we can work with our GitLab repository, we need to enable the "Allow force push" setting. In the project, go to "Settings > Branch Rules" and click "View details" next to the main branch. Toggle the switch to allow force push. 
+
+## Using an access token as a password
 
 We also need to set up an access token for security. Click your user icon (top right of the side panel) then click "Edit profile". This gives you a new side bar. Click "Access tokens" in that side bar, then "Add new token" in the top left. Your token needs a name, and you need to check the "read_repository" and "write_repository" scopes. Then click "create token". 
 
