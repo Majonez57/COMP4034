@@ -1,6 +1,8 @@
 # Robot Behaviours
 In this lab, you will program 3 behaviours and a state machine that will manage those behaviours. Your robot will be able to follow a wall, avoid obstacles, and perform a random walk to find a wall to follow. 
 
+The deadline for this minitask is 23:59 03/11/2025. You will need to demo your code on a robot to a lab TA to get full marks.
+
 # Before you begin
 Pull the code skeleton from our GitHub and move it into the right place in your Docker setup. Have a look at the package structure and you might notice something... 
 
