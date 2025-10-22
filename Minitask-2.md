@@ -36,7 +36,7 @@ There are three key parts of this message we're interested in:
 
 🤖 Now, open up the skeleton code `minitask2.py` and find the callback method that processes the LIDAR data. There are some "unknown variables" you will need to name by experimenting with the robot in different locations: `direction_1` to `direction_4`. You should name those variables something more descriptive. 
 
-(Hint: You should have found out that `ranges` is the returned distances for all LIDAR scans. The LIDAR scans 365 degrees, so `ranges` is `[0]` to `[364]`.)
+(Hint: You should have found out that `ranges` is the returned distances for all LIDAR scans. The LIDAR scans 360 degrees, so `ranges` is `[0]` to `[359]`. This hint previously implied there were 365 degrees in a circle, _whoops!_)
 
 ❓ What LIDAR readings to you get when something is too far away for the robot to detect? 
 
