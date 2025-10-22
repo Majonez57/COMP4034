@@ -1,3 +1,11 @@
+# If you can already use git, read this first
+If you have experience of using git, or other similar version control, then you can skim through most of this page. Some highlights are included at the top here that you need to make sure you have done, so that you can fully engage with the module.
+1. You will need access to [CS GitLab](https://projects.cs.nott.ac.uk)! You should sign-in to the CS GitLab server to activate your account. If you receive any kind of error message, fill in [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=7qe9Z4D970GskTWEGCkKHqFAJAlg3IBLqnS9TdPCEFZUN1FFMkZLUEpRUE5URTdTTjBaRzRPUVQzMC4u).
+2. Skeleton code is provided on this GitHub page, so you'll need to clone it
+3. Submission code goes onto the CS GitLab, where you will be assigned a team repository
+
+If you need more detail about any of those steps, you can find it on this page. 
+
 # What is git?
 Git is a _version control_ tool: it allows you to track changes to your code and collaborate with team-mates. We will be using the CS GitLab server, which is where you will store your code so you can access it outside of the lab (using git). This page will take you through the git basics you will need to complete this course, although there is further reading at the end of the page if you want to improve your git skills. 
 
