@@ -23,7 +23,7 @@ We suggest you work through the lab book in the following order:
 1. [[Using git in this module]]
 1. [[Minitask 1]] - publish, subscribe, and go!
 1. [[Minitask 2]] - robot behaviours
-1. [[Minitask 3]] - robot vision
+1. [[Minitask 3]] - robot vision and navigation
 
 ## IMPORTANT: Lab safety
 You need to observe lab safety procedures at all time. Students who do not follow lab safety will be asked to leave the lab, which may impact their grade. If you have any questions about safety, just ask a lab demonstrator. The key points are:
