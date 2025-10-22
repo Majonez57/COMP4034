@@ -18,16 +18,12 @@ Your VSCode is now running the Docker container. To use ROS2, you will need to u
 We **strongly** recommend you set up an installation of ROS on your own machine, since B85 is only available during your timetabled lab slots. This will allow you to work on your code in simulation, before you try it on the real robots in the lab. You can use the page "ROS on your own machine" as a guide.
 
 ## Suggested working order
-We suggest you work through the wiki in the following order:
+We suggest you work through the lab book in the following order:
 1. [[ROS2 basics]]
 1. [[Using git in this module]]
 1. [[Minitask 1]] - publish, subscribe, and go!
 1. [[Minitask 2]] - robot behaviours
 1. [[Minitask 3]] - robot vision
- 
-But this is not a strict order. If you are already familiar with git, you can skip over that section However, make note that you are required to use the CS GitLab to collaborate with your team mate and submit your programs for all your practical work! 
-
-We hope you will find it helpful to refer back to the ROS2 basics page as you progress through the course. 
 
 ## IMPORTANT: Lab safety
 You need to observe lab safety procedures at all time. Students who do not follow lab safety will be asked to leave the lab, which may impact their grade. If you have any questions about safety, just ask a lab demonstrator. The key points are:
