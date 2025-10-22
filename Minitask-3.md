@@ -3,6 +3,8 @@ The goal of this minitask is to develop a robot behaviour where the robot patrol
  
 The deadline for this minitask is 23:59 Monday 17/11/2025. You will need to demo your code on a robot to a lab TA to get full marks.
 
+# Goals
+
 # Before you begin
 
 # Using actions for navigation
