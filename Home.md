@@ -1,4 +1,4 @@
-Welcome to the COMP4034 wiki! We will be using this space as a "lab book" - a set of exercises for you to work through to learn how to control the TurtleBot with ROS2. We call these exercises "minitasks". There are three minitasks that you should complete by (date) so that you are ready for the release of the final coursework. 
+Welcome to the COMP4034 wiki! We will be using this space as a "lab book" - a set of exercises for you to work through to learn how to control the TurtleBot with ROS2. We call these exercises "minitasks". There are three minitasks that you should complete so that you are ready for the release of the final coursework. 
 
 ## Using ROS in the labs (Docker quick-start guide)
 The lab machines in B85 use a Docker image to run ROS2 Humble on Ubuntu 22.04. To get the Docker image working, you need to do the following:
