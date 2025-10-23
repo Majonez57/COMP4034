@@ -36,6 +36,7 @@ There are three key parts of this message we're interested in:
 3. ranges
 
 ❓ What type are each of these variables? 
+
 ❓ What is each variable representing?
 
 🤖 Now, open up the skeleton code `minitask2.py` and find the callback method that processes the LIDAR data. There are some "unknown variables" you will need to name by experimenting with the robot in different locations: `direction_1` to `direction_4`. You should name those variables something more descriptive. 
@@ -48,7 +49,9 @@ There are three key parts of this message we're interested in:
 Now that you know what the LIDAR data looks like, you can get your robot to drive forwards until it gets too close to something. Since the LIDAR data is in increments of 1 degree, one single reading won't be enough to establish if you're too close to something (since that single LIDAR scan might miss the object!). 
 
 ❓ Decide on a range of scan points to consider when deciding if you're too close to something
+
 ❓ Decide on a sensible way to aggregate the data over multiple LIDAR points into a single reading
+
 ❓ How close is "too close"? The LIDAR returns readings in metres, so use that to make a good first guess, then experiment! 
 
 🤖 You should issue a Twist message to drive forwards, until the robot is too close to something. Then, publish a Twist with everything set to zero to stop the robot. 
@@ -65,6 +68,7 @@ You understand the LIDAR data, you can stop the robot if it's too close to somet
 For this behaviour, your robot should be able to decide if there is a wall on its left- or right-hand side and then follow that wall in the straightest line it can. It should also keep a sensible distance away from the wall to avoid collisions. 
 
 ❓ How close is "too close" to the wall? Again, you should experiment - but it's probably slightly closer than your obstacle avoidance distance, as a good starting guess
+
 ❓ How can you keep your robot following in a straight line? You'll need to implement a PID controller, but try implementing just the Proportional controller first, rather than trying to tune the whole thing at once. 
 
 🤖 Implement wall-following. You should be able to make this work with your obstacle avoidance code pretty easily, but if it helps you can separate the code out and just work on one part at a time. 
@@ -75,6 +79,7 @@ If your robot isn't following a wall, and it isn't currently avoiding an obstacl
 There are lots of exploration strategies that you'll hear about in the lectures and can learn about from doing extra reading. The most basic exploration technique is a "random walk", where the robot travels a random distance forwards, then turns a random degree in a random direction. 
 
 ❓ There's lots of things for you to experiment with and decide here: what's a good range for random movement forwards? For the angle to turn? Start with small amounts and experiment in simulation
+
 ❓ Your robot has positive and negative rotation, as we've mentioned previously. Which way turns left, which way turns right? How can you use this when deciding which direction to turn?
 
 🤖 Implement your random walk behaviour. 
@@ -88,6 +93,8 @@ Now you have three behaviours, how can you structure them so the robot is always
 The most simple way to do this is using a finite state machine (FSM), however there are other types of behaviour management (e.g. subsumption) that you've heard about in the lectures. 
 
 🤖 Choose a behaviour management technique to implement, and get everything working in simulation. 
+
+❓ There's some behaviour transitions for you to decide by yourself here - for example, what do you think the robot should do if the robot ends up following the wall around in a circle?
 
 # On the real robot 
 We've talked about the "sim 2 real" gap in lectures - how, when you develop something in simulation, it doesn't immediately translate to the real world. 
