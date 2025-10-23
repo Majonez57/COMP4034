@@ -14,6 +14,8 @@ Pull the code skeleton from our GitHub and move it into the right place in your 
 1. When writing ROS2 code, you should keep your sensor callbacks to **only** processing the incoming sensor data. The logic of what you do with that sensor data should go elsewhere, e.g. into some kind of control method. For this code, you can start by using the timer callback as the controller. 
 2. Each behaviour should be its own ROS2 node, in its own package. Consider this a stretch exercise for this task, and we'll cover this in more detail in the next minitask.
 
+🤖 You may want to use the TurtleBot House map for this task, as it has more straight walls for your robot to follow. Launch it using `ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py`
+
 # Goals
 By the end of this minitask, you should be able to:
 * Have your robot avoid obstacles using the LIDAR
@@ -93,6 +95,7 @@ We've talked about the "sim 2 real" gap in lectures - how, when you develop some
 There's one very important sim 2 real thing you will need to explore and fix before you can put your final code onto the real robot, and that's checking that the LIDAR data from the real robot matches what you got from the simulated robot. 
 
 ❓ How can you check this? 
+
 ❓ Which readings in particular might be different between the simulation and real life? 
 
 You can see what the robot is "seeing" using a tool called RViz, which can be launched by using `ros2 launch turtlebot_bringup rviz2.launch.py`. We'll be using this tool a lot going forwards, since it can show map data, LIDAR data, and camera data all through one interface. Spend some time getting familiar with it when you're testing your code on the real robot. 
