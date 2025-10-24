@@ -97,6 +97,14 @@ The most simple way to do this is using a finite state machine (FSM), however th
 ❓ There's some behaviour transitions for you to decide by yourself here - for example, what do you think the robot should do if the robot ends up following the wall around in a circle?
 
 # On the real robot 
+## Quality of Service settings
+QoS (quality of service) settings allow us to specify certain things about the sensors we're using. For the LIDAR, there's a mismatch between what the sensor can offer for its reliability ("best effort"), and what ROS wants in terms of its reliability ("reliable").
+
+You'll need to add some code to change the QoS settings when you create your LIDAR subscriber, so that ROS accepts the LIDAR's best guess at the data. You need to include `from rclpy.qos import QoSProfile` at the top of your code, then add the following to your subscriber:
+
+TBC
+
+## Sim 2 Real gaps
 We've talked about the "sim 2 real" gap in lectures - how, when you develop something in simulation, it doesn't immediately translate to the real world. 
 
 There's one very important sim 2 real thing you will need to explore and fix before you can put your final code onto the real robot, and that's checking that the LIDAR data from the real robot matches what you got from the simulated robot. 
