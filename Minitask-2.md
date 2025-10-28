@@ -43,6 +43,8 @@ There are three key parts of this message we're interested in:
 
 (Hint: You should have found out that `ranges` is the returned distances for all LIDAR scans. The LIDAR scans 360 degrees, so `ranges` is `[0]` to `[359]`. This hint previously implied there were 365 degrees in a circle, _whoops!_)
 
+IMPORTANT NOTE: Due to changes in hardware and settings, in some machines you may get less than 360 scan values (please check the `length` of your `ranges` array. If you have less than 360 values, you should look at your `angle_increment`, which is the angle increment between two consecutive scan lines, i.e. `angle_increment` x `len(ranges)` should return something close to 2PI. In such a case, you should work out the left/right/front/back directions as necessary using arithmetics.
+
 ❓ What LIDAR readings to you get when something is too far away for the robot to detect? 
 
 ## Task 2: driving forwards and not hitting things
