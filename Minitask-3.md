@@ -12,7 +12,7 @@ By the end of this minitask, you should be able to:
 5. Use OpenCV to do basic colour slicing on an image
 
 # Before you begin
-For this minitask, you will be creating your own packages rather than pulling skeleton code from this GitHub. You will structure your code **into two packages** (one for navigation, one for vision) and link them using a launch file. 
+❗**For this minitask, you will be creating your own packages rather than pulling skeleton code from this GitHub**. You will structure your code into two packages (one for navigation, one for vision) and link them using a launch file. 
 
 To start with, you will need to create the navigation package by running `cd ros2_ws/src` (in vscode, after you've started Docker!) and then `ros2 pkg create --build-type ament_python --license Apache-2.0 --node-name nav_node nav_package`. 
 
