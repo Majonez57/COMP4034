@@ -37,9 +37,7 @@ In the rviz window, you should see the `LaserScan` from the Lidar sensor (Red po
 
 ❓What do the three different map colours represent?
 
-❓How is the robot calculating this map?
-
-❓Where do you think (0,0) on this map is?
+❓Where do you think the origin of this map is?
 
 Now, to make a full map, you will need to drive your robot around. Use the teleoperation node (`ros2 run turtlebot3_teleop teleop_keyboard`) in a new terminal, and move around the house until you have a full map.
 
