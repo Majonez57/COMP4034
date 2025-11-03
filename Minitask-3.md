@@ -51,8 +51,17 @@ If you are happy with your map, kill all your terminals before proceeding.
 Open the `nav_node.py` file 
 
 # Task 2: Vision with the OpenCV bridge 
+
+In the last minitask, your had your robot perform behaviours based on the Lidar sensor. To enable your robot to react to visual cues, you'll use some simple computer vision with the [OpenCV](https://docs.opencv.org/4.12.0/) library.
+
 ## Task 1: creating a vision node and package 
 
+Similar to before, create another package (Hint: `ros2 pkg create...`) called `eye_package` with a node called `eye_node`. 
+
 # Putting it together
+
+## Launch files
+
+Launch files are useful scripts that tell ROS2 to open multiple nodes. In fact, you've already been using some with `ros2 launch`. ??? Your main function in `eye_node` requires the `nav_node` to be running, so instead of using `ros2 run` twice, you will create a single launchfile to do both at the same time.
 
 # On the real robot
